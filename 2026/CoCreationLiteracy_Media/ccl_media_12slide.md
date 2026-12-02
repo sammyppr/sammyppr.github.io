@@ -38,7 +38,7 @@ style: |
 
 (おっと教員もだ...)
 
-- [出席管理システム](./data/unipa_attendance.pdf)
+- [出席管理システム](https://sammyppr.github.io/2026/CoCreationLiteracy_Media/data/unipa_attendance.pdf)
 
 
 # 報道自由度指標と制度環境の比較分析<br>（国際比較：グローバルメディア政策と表現の自由）
@@ -85,7 +85,9 @@ Manabaのレポートより以下を提出せよ。
 
 との声明文を出しています。
 
-残念ながら、2015年2月1に後藤が殺害されたとみられる動画がインターネット上に公開されました。
+残念ながら、2015年2月1に後藤さんが殺害されたとみられる動画がインターネット上に公開されました。
+
+- [Wikipedia 後藤健二](https://ja.wikipedia.org/wiki/%E5%BE%8C%E8%97%A4%E5%81%A5%E4%BA%8C_(%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%8A%E3%83%AA%E3%82%B9%E3%83%88))
 
 ### 世界報道自由ランキング
 - [Press freedom index](https://rsf.org/en/index)
@@ -145,23 +147,23 @@ Manabaのレポートより以下を提出せよ。
 
 これを元にGoogleNotebookにスライドしてもらったのをみてみましょう。
 
-- [2026年世界報道自由度ランキング](data/Global_Press_Freedom_Emergency.pdf)
+- [2026年世界報道自由度ランキング](https://sammyppr.github.io/2026/CoCreationLiteracy_Media/data/Global_Press_Freedom_Emergency.pdf)
 
 ### JAPAN
 - [JAPAN](https://rsf.org/en/country/japan)
 
 こちらもGoogleNotebookにスライド化してもらいました。
 
-- [見えない壁：日本の報道の自由を阻むもの](data/Japan_s_Press_Freedom_Paradox.pdf)
+- [見えない壁：日本の報道の自由を阻むもの](https://sammyppr.github.io/2026/CoCreationLiteracy_Media/data/Japan_s_Press_Freedom_Paradox.pdf)
 
 ### 世界の状況
 エリア別に同様にスライドを作成してみました。
 
-- [アフリカ](data/Africa_s_Shrinking_Press_Space.pdf)
-- [南北アメリカ](data/Americas_Press_Crisis_2026.pdf)
-- [アジア太平洋](data/The_Legal_War_on_Asia-Pacific_Journalism.pdf)
-- [欧州・中央アジア](data/Weaponizing_Law_Against_the_Press.pdf)
-- [中東・北アフリカ](data/MENA_Press_Freedom_2026.pdf)
+- [アフリカ](https://sammyppr.github.io/2026/CoCreationLiteracy_Media/data/Africa_s_Shrinking_Press_Space.pdf)
+- [南北アメリカ](https://sammyppr.github.io/2026/CoCreationLiteracy_Media/data/Americas_Press_Crisis_2026.pdf)
+- [アジア太平洋](https://sammyppr.github.io/2026/CoCreationLiteracy_Media/data/The_Legal_War_on_Asia-Pacific_Journalism.pdf)
+- [欧州・中央アジア](https://sammyppr.github.io/2026/CoCreationLiteracy_Media/data/Weaponizing_Law_Against_the_Press.pdf)
+- [中東・北アフリカ](https://sammyppr.github.io/2026/CoCreationLiteracy_Media/data/MENA_Press_Freedom_2026.pdf)
 
 # まとめ
 報道の自由度がなくなれば、私たちは正しい情報を得ることができず、それにより間違った方向に国が導かれる可能性があります。
@@ -192,4 +194,4 @@ Manabaのレポートより以下を提出せよ
 
 授業終了時にも登録が必要です。
 (おっと教員もだ...)
-- [出席管理システム](./data/unipa_attendance.pdf)
+- [出席管理システム](https://sammyppr.github.io/2026/CoCreationLiteracy_Media/data/unipa_attendance.pdf)
