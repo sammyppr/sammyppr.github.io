@@ -53,6 +53,24 @@ footer: ""
 となります。
 また、CSSはマジで進化が激しいので、時期によって書き方がどんどん変わっていくものだと思ってください。
 
+---
+### GithubのURL提出
+manabaに以下を提出してください。
+
+Githubの本演習用のリポジトリのURL
+
+例えば、自分の場合であれば
+https://github.com/sammyppr/ID2026
+
+をコピーして、貼ってください。
+
+---
+### 同期されてますか？
+VSCodeの左、上から3番目のアイコンに数字がついている場合には同期されていません。
+1. 「変更」のところの右の「+」アイコン(すべての変更をステージ)をクリック
+2. 「ステージされている変更」にファイルが入ったら、メッセージに何かコメントを(アップデート、とかでも可)入力して「コミット」ボタンを押す
+3. 「同期」ボタンを押す
+
 
 # 今日の内容
 
@@ -77,7 +95,9 @@ footer: ""
 ---
 ### CMS のシェア
 いろいろなものがありますが、シェアを確認してみましょう。
-「CMS シェア 2025」でググってみましょう。
+「CMS シェア 2026」でググってみましょう。
+
+- [【2026年】CMSシェア率｜世界・日本で高い人気を誇るCMSとは](https://www.hubspot.jp/products/cms/cms-share)
 
 ダントツでWordpressが利用されていることになります。
 残りの5回でこれを利用できる様になりましょう。
@@ -88,7 +108,9 @@ footer: ""
 > Wordpressはオワコン？
 
 という意見があります。
-[なぜWordPressはオワコンなのか？](https://doku-pro.com/wordpress_endcontents/)
+- [なぜWordPressはオワコンなのか？](https://doku-pro.com/wordpress_endcontents/)
+
+- [Google Trend 最新](https://trends.google.co.jp/explore?q=wordpress&date=all&geo=Worldwide)
 
 ですが、結論としては
 - エンジニアを目指す人にとっては技術的にはオワコン
@@ -177,10 +199,9 @@ OSによって、
 
 に飛ばされると思います。
 
-FreeDownloadをクリックしてダウンロードしてください。
+グレー背景のところのFreeDownloadをクリックしてダウンロードしてください。
 MAMP-MAMP-PRO-Downloader.zip
-を解凍して、起動してからDownloadしましょう。(時間かかる？？？)
-
+を解凍して、起動してからDownloadしましょう。(時間かかる？？？....参考17分)
 インストールしましょう。
 Downloaderからダウンロードが終わるとインストーラが開きます。
 終わると、MAMP PROもインストールされますが、捨てましょう。
@@ -189,11 +210,11 @@ Downloaderからダウンロードが終わるとインストーラが開きま�
 ### wordpressのダウンロード
 > https://wordpress.com/ja/
 
-はサーバ付きの別サービスです。こちらは有料になります。
+はサーバ付きの**別のサービス**です。こちらは有料になります。
 
 - https://ja.wordpress.org/
 
-から「WordPressを入手」「Wordpress6.8.3をダウンロード」をクリックしましょう。
+から「WordPressを入手」「Wordpressをダウンロード 7.1.5」をクリックしましょう。
 
 ---
 ### Webサーバ上にwordpressを設置
@@ -202,7 +223,7 @@ Downloaderからダウンロードが終わるとインストーラが開きま�
 - ダウンロードしたwordpressを解凍してこの中に移動(htdocsの中にwordpressフォルダを入れる)
 - PreferencesはOKで閉じる
 - Startで「Welcome to MAMP」が表示されるまで待つ
-- 「My Website」をクリックして、「http://localhost:8888/wordpress/」になるようにURLを追記してリターン
+- 「My Website」をクリックして、「wordpress」をクリック
 - 「WordPressへようこそ。始める前に、以下の項目を知っておく必要があります。」が表示されればここまでOK
 
 5つの項目知ってませんね。準備しましょう。
@@ -227,7 +248,7 @@ Downloaderからダウンロードが終わるとインストーラが開きま�
 - ToolsからphpMyAdmin
 - データベースタブをクリック
 - データベース名にwordpress
-- utf8_general_ciとなっていることを確認
+- ~~utf8_general_ci~~ utf8mb4_0900_ai_ciとなっていることを確認(MySQL8.0から標準に)
 - 作成
 
 これでデータベース名がwordpressとなりました。
@@ -238,6 +259,7 @@ Downloaderからダウンロードが終わるとインストーラが開きま�
 - 「さあ、始めましょう」
 - データベース名・ユーザ名・パスワード・データベースのホスト名を入力して「送信」
 - あとは必要情報を適宜入力していきましょう。ID,Password忘れないように！
+(忘れるくらいなら、test/test にして脆弱性)
 - 検索エンジンがサイトをインデックスしないようにする、で問題ないです。
 - ログイン画面が出れば成功です。
 - 登録したID,Passwordでログインしてみましょう。
@@ -264,9 +286,9 @@ Mac Intel/Mac Apple Silicon/Windows
 ### 最初の設定
 設定 - 一般から
 - サイトの言語：日本語
-- タイムゾーン：UTC+9
+- タイムゾーン：東京 or UTC+9
 
-に設定しましょう。
+に設定しましょう。(変更を保存を忘れずに)
 
 
 
@@ -349,6 +371,7 @@ httpsは
 であり、暗号化されています。現在は、httpsが推奨されているため、最終的にどちらにアクセスしても
 
 - https://www.thu.ac.jp:443
+
 に接続されます(ほぼ全てのサーバがこのように設定されています)。
 
 ---
@@ -594,11 +617,14 @@ Ver5.0からGutenbergというエディタを利用することが前提とな�
 とすることで投稿・固定ページを作成していきます。
 
 ちょっと覗いてみましょう。
+- [【図解あり】WordPressブロックエディタ（Gutenberg）の使い方](https://www.xserver.ne.jp/blog/using-block-editor/)
+<!--
 [WordPress5.0の新エディタ「Gutenberg（グーテンベルグ）」の使い方](https://bazubu.com/how-to-use-gutenberg-36143.html)
+-->
 
 ---
 ### V6.0の新機能
-FSEというのに対応しましたが、まだ公開されて日が浅いため、とりあえず触れないようにしておきます。
+FSEというのに対応しましたが、まだ微妙なため、とりあえず触れないようにしておきます。
 
 > FSEはFSE対応のテーマと一緒でないと利用できない
 
@@ -609,7 +635,7 @@ FSEというのに対応しましたが、まだ公開されて日が浅いた�
 ### テーマとは
 Wordpressのデザインや構造を決定づけるものとなります。
 
-デフォルトではWordpress6.8.3では
+デフォルトではWordpress7.1.5では
 - Twenty Twenty-Three
 - Twenty Twenty-Four
 - Twenty Twenty-Five
@@ -695,7 +721,7 @@ Wordpressの機能を簡単に拡張する機能となります。
 
 ---
 ### プラグインの動向
-「wordpress プラグイン 2025」
+「wordpress プラグイン 2026」
 
 でググってみましょう。
 
