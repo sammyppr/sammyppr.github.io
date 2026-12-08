@@ -42,7 +42,7 @@ Googleが提供する様々な管理ツールについて学修する。
 11.   [AIツールI](./mr6_11.md)
 ChatGPT/GeminiといったAIチャットについて学修する。
 
-12.   [AIツールII]
+12.   [AIツールII](./mr6_12.md)
 RAG技術を簡単に利用できるNotebookLMについて学修する。
 
 13.   [AIツールIII]
