@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>高橋 蒼 | ポートフォリオ — 映像・グラフィック・情報・造形</title>
+  <meta name="description" content="映像・グラフィック・情報・造形の4領域を横断して制作を行う高橋蒼のポートフォリオサイト。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;600;700&family=Shippori+Mincho:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">メインコンテンツへ移動</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-jp">高橋 蒼</span>
+        <span class="brand-en">Aoi Takahashi</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="siteNav">MENU</button>
+      <nav id="siteNav" class="site-nav" aria-label="メインナビゲーション">
+        <a class="nav-link is-active" href="index.html">Works <span class="nav-jp">作品一覧</span></a>
+        <a class="nav-link" href="about.html">About <span class="nav-jp">自己紹介</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-eyebrow">
+          <span class="hero-dot" aria-hidden="true"></span>
+          <span>Portfolio 2024–2026 / Tokyo, Japan</span>
+        </div>
+
+        <div class="hero-grid">
+          <div>
+            <h1 class="hero-title">
+              時間・平面・構造・物質を<br>
+              行き来するデザインの記録。
+            </h1>
+            <div class="hero-disciplines">
+              <a href="#works" class="discipline-pill" data-filter-jump="film">
+                <span class="swatch-dot film" aria-hidden="true"></span>映像 / Film
+              </a>
+              <a href="#works" class="discipline-pill" data-filter-jump="graphic">
+                <span class="swatch-dot graphic" aria-hidden="true"></span>グラフィック / Graphic
+              </a>
+              <a href="#works" class="discipline-pill" data-filter-jump="info">
+                <span class="swatch-dot info" aria-hidden="true"></span>情報 / Information
+              </a>
+              <a href="#works" class="discipline-pill" data-filter-jump="form">
+                <span class="swatch-dot form" aria-hidden="true"></span>造形 / Form
+              </a>
+            </div>
+          </div>
+
+          <p class="hero-lead">
+            「映像」「グラフィック」「情報」「造形」の4つの表現領域を軸に、空間の体験設計からエディトリアル、インタラクティブシステム、プロダクトまでを一貫した視点で制作しています。各作品カードから詳細な制作プロセスをご覧いただけます。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="works" aria-label="作品一覧">
+      <div class="container">
+        <div class="works-toolbar">
+          <div class="filter-group" role="group" aria-label="カテゴリー絞り込み">
+            <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">
+              すべて <span class="filter-count">08</span>
+            </button>
+            <button class="filter-btn" type="button" data-filter="film" aria-pressed="false">
+              <span class="swatch-dot film" aria-hidden="true"></span>映像 <span class="filter-count">02</span>
+            </button>
+            <button class="filter-btn" type="button" data-filter="graphic" aria-pressed="false">
+              <span class="swatch-dot graphic" aria-hidden="true"></span>グラフィック <span class="filter-count">02</span>
+            </button>
+            <button class="filter-btn" type="button" data-filter="info" aria-pressed="false">
+              <span class="swatch-dot info" aria-hidden="true"></span>情報 <span class="filter-count">02</span>
+            </button>
+            <button class="filter-btn" type="button" data-filter="form" aria-pressed="false">
+              <span class="swatch-dot form" aria-hidden="true"></span>造形 <span class="filter-count">02</span>
+            </button>
+          </div>
+
+          <div class="view-controls" role="group" aria-label="表示切替">
+            <button class="view-btn is-active" type="button" data-view="grid" aria-pressed="true">Grid</button>
+            <button class="view-btn" type="button" data-view="list" aria-pressed="false">Index</button>
+          </div>
+        </div>
+
+        <div class="works-section">
+          <!-- Grid View -->
+          <div id="worksGrid" class="works-grid">
+            <!-- 01 Film -->
+            <article class="work-card" data-category="film">
+              <a class="work-card-link" href="works/film-echoes.html">
+                <div class="work-thumb">
+                  <img src="assets/images/film-echoes.jpg" alt="映像作品『残響の輪郭』コンクリート空間に差し込む光のスティル" loading="lazy">
+                  <span class="work-cat-badge"><span class="swatch-dot film"></span>映像 / Film</span>
+                </div>
+                <div class="work-meta">
+                  <span>01 / SHORT FILM · 06:40</span>
+                  <span>2026</span>
+                </div>
+                <h2 class="work-title">
+                  残響の輪郭
+                  <span class="work-title-en">Echoes of Concrete</span>
+                </h2>
+                <p class="work-desc">都市の無機質なコンクリート空間における光の移動と環境音の残響を35mmフィルム質感で記録した実験映像。</p>
+                <span class="work-cta">詳細を見る →</span>
+              </a>
+            </article>
+
+            <!-- 02 Graphic -->
+            <article class="work-card" data-category="graphic">
+              <a class="work-card-link" href="works/graphic-margin.html">
+                <div class="work-thumb">
+                  <img src="assets/images/graphic-margin.jpg" alt="グラフィック作品『余白と構造』建築展ポスターと図録の俯瞰写真" loading="lazy">
+                  <span class="work-cat-badge"><span class="swatch-dot graphic"></span>グラフィック / Graphic</span>
+                </div>
+                <div class="work-meta">
+                  <span>02 / EDITORIAL &amp; POSTER</span>
+                  <span>2026</span>
+                </div>
+                <h2 class="work-title">
+                  余白と構造
+                  <span class="work-title-en">Margin &amp; Structure</span>
+                </h2>
+                <p class="work-desc">現代建築の企画展に向けて設計したB1ポスターシリーズおよびスイスグリッド構成の展覧会図録。</p>
+                <span class="work-cta">詳細を見る →</span>
+              </a>
+            </article>
+
+            <!-- 03 Information -->
+            <article class="work-card" data-category="info">
+              <a class="work-card-link" href="works/info-soundscape.html">
+                <div class="work-thumb">
+                  <img src="assets/images/info-soundscape.jpg" alt="情報デザイン作品『東京の音地図』インタラクティブ可視化UI" loading="lazy">
+                  <span class="work-cat-badge"><span class="swatch-dot info"></span>情報 / Information</span>
+                </div>
+                <div class="work-meta">
+                  <span>03 / DATA VISUALIZATION · WEB</span>
+                  <span>2026</span>
+                </div>
+                <h2 class="work-title">
+                  東京の音地図
+                  <span class="work-title-en">Tokyo Soundscape Archive</span>
+                </h2>
+                <p class="work-desc">都内64地点の環境音データを時間帯・高度・周波数帯域で空間的に読み解くインタラクティブ・アーカイブ。</p>
+                <span class="work-cta">詳細を見る →</span>
+              </a>
+            </article>
+
+            <!-- 04 Form -->
+            <article class="work-card" data-category="form">
+              <a class="work-card-link" href="works/form-vessel.html">
+                <div class="work-thumb">
+                  <img src="assets/images/form-vessel.jpg" alt="造形作品『光の器』アルミ鋳造と和紙による照明プロダクト" loading="lazy">
+                  <span class="work-cat-badge"><span class="swatch-dot form"></span>造形 / Form</span>
+                </div>
+                <div class="work-meta">
+                  <span>04 / OBJECT · CAST ALUMINUM &amp; WASHI</span>
+                  <span>2026</span>
+                </div>
+                <h2 class="work-title">
+                  光の器
+                  <span class="work-title-en">Vessel of Light</span>
+                </h2>
+                <p class="work-desc">砂型鋳造の無垢アルミニウムと手漉き越前和紙の組み合わせにより、間接光の柔らかな階調を生み出す卓上照明。</p>
+                <span class="work-cta">詳細を見る →</span>
+              </a>
+            </article>
+
+            <!-- 05 Film -->
+            <article class="work-card" data-category="film">
+              <a class="work-card-link" href="works/film-breathing.html">
+                <div class="work-thumb">
+                  <img src="assets/images/film-breathing.jpg" alt="映像作品『呼吸するタイポグラフィ』展示オープニングモーション" loading="lazy">
+                  <span class="work-cat-badge"><span class="swatch-dot film"></span>映像 / Film</span>
+                </div>
+                <div class="work-meta">
+                  <span>05 / MOTION GRAPHICS · 02:15</span>
+                  <span>2025</span>
+                </div>
+                <h2 class="work-title">
+                  呼吸するタイポグラフィ
+                  <span class="work-title-en">Breathing Type</span>
+                </h2>
+                <p class="work-desc">企画展「文字の現在地」のために制作した、仮名文字の筆致と呼吸のリズムを幾何学的に展開する映像インスタレーション。</p>
+                <span class="work-cta">詳細を見る →</span>
+              </a>
+            </article>
+
+            <!-- 06 Graphic -->
+            <article class="work-card" data-category="graphic">
+              <a class="work-card-link" href="works/graphic-yoi.html">
+                <div class="work-thumb">
+                  <img src="assets/images/graphic-yoi.jpg" alt="グラフィック作品『喫茶「宵」VI設計』パッケージとカード" loading="lazy">
+                  <span class="work-cat-badge"><span class="swatch-dot graphic"></span>グラフィック / Graphic</span>
+                </div>
+                <div class="work-meta">
+                  <span>06 / VISUAL IDENTITY &amp; PACKAGING</span>
+                  <span>2025</span>
+                </div>
+                <h2 class="work-title">
+                  喫茶「宵」VI設計
+                  <span class="work-title-en">Cafe Yoi Identity</span>
+                </h2>
+                <p class="work-desc">夕方から深夜にかけて開く珈琲スタンドのためのロゴ、珈琲豆缶パッケージ、活版印刷ショップカードの統合VI。</p>
+                <span class="work-cta">詳細を見る →</span>
+              </a>
+            </article>
+
+            <!-- 07 Information -->
+            <article class="work-card" data-category="info">
+              <a class="work-card-link" href="works/info-wayfinding.html">
+                <div class="work-thumb">
+                  <img src="assets/images/info-wayfinding.svg" alt="情報デザイン作品『災害時の視覚的案内システム』サインとモバイルUI" loading="lazy">
+                  <span class="work-cat-badge"><span class="swatch-dot info"></span>情報 / Information</span>
+                </div>
+                <div class="work-meta">
+                  <span>07 / SIGNAGE &amp; UX SYSTEM</span>
+                  <span>2025</span>
+                </div>
+                <h2 class="work-title">
+                  静穏な避難誘導システム
+                  <span class="work-title-en">Calm Wayfinding</span>
+                </h2>
+                <p class="work-desc">災害発生時の心理的負荷を抑えながら高台避難経路を的確に伝える、多言語サイン計画とオフライン連動モバイルUI。</p>
+                <span class="work-cta">詳細を見る →</span>
+              </a>
+            </article>
+
+            <!-- 08 Form -->
+            <article class="work-card" data-category="form">
+              <a class="work-card-link" href="works/form-polyhedron.html">
+                <div class="work-thumb">
+                  <img src="assets/images/form-polyhedron.jpg" alt="造形作品『折り畳む幾何』木組みと真鍮ヒンジの立体オブジェ" loading="lazy">
+                  <span class="work-cat-badge"><span class="swatch-dot form"></span>造形 / Form</span>
+                </div>
+                <div class="work-meta">
+                  <span>08 / KINETIC SCULPTURE · HINOKI &amp; BRASS</span>
+                  <span>2025</span>
+                </div>
+                <h2 class="work-title">
+                  折り畳む幾何
+                  <span class="work-title-en">Folding Polyhedron</span>
+                </h2>
+                <p class="work-desc">木曽檜の平面と精密削り出し真鍮ヒンジが連動し、平面から多面体へと展開する可動式立体造形作品。</p>
+                <span class="work-cta">詳細を見る →</span>
+              </a>
+            </article>
+          </div>
+
+          <!-- Index List View -->
+          <div id="worksList" class="works-list" aria-label="インデックス形式一覧">
+            <a class="work-row" data-category="film" href="works/film-echoes.html">
+              <span class="work-row-no">01</span>
+              <span class="work-row-cat"><span class="swatch-dot film"></span>映像</span>
+              <span class="work-row-title">残響の輪郭 / Echoes of Concrete</span>
+              <span class="work-row-medium">Short Film, Spatial Audio (6m 40s)</span>
+              <span class="work-row-year">2026</span>
+              <span class="work-row-arrow">→</span>
+            </a>
+            <a class="work-row" data-category="graphic" href="works/graphic-margin.html">
+              <span class="work-row-no">02</span>
+              <span class="work-row-cat"><span class="swatch-dot graphic"></span>グラフィック</span>
+              <span class="work-row-title">余白と構造 / Margin &amp; Structure</span>
+              <span class="work-row-medium">Exhibition Posters, Catalog Book</span>
+              <span class="work-row-year">2026</span>
+              <span class="work-row-arrow">→</span>
+            </a>
+            <a class="work-row" data-category="info" href="works/info-soundscape.html">
+              <span class="work-row-no">03</span>
+              <span class="work-row-cat"><span class="swatch-dot info"></span>情報</span>
+              <span class="work-row-title">東京の音地図 / Tokyo Soundscape Archive</span>
+              <span class="work-row-medium">Data Visualization, Web Interface</span>
+              <span class="work-row-year">2026</span>
+              <span class="work-row-arrow">→</span>
+            </a>
+            <a class="work-row" data-category="form" href="works/form-vessel.html">
+              <span class="work-row-no">04</span>
+              <span class="work-row-cat"><span class="swatch-dot form"></span>造形</span>
+              <span class="work-row-title">光の器 / Vessel of Light</span>
+              <span class="work-row-medium">Cast Aluminum, Echizen Washi</span>
+              <span class="work-row-year">2026</span>
+              <span class="work-row-arrow">→</span>
+            </a>
+            <a class="work-row" data-category="film" href="works/film-breathing.html">
+              <span class="work-row-no">05</span>
+              <span class="work-row-cat"><span class="swatch-dot film"></span>映像</span>
+              <span class="work-row-title">呼吸するタイポグラフィ / Breathing Type</span>
+              <span class="work-row-medium">Motion Installation (2m 15s)</span>
+              <span class="work-row-year">2025</span>
+              <span class="work-row-arrow">→</span>
+            </a>
+            <a class="work-row" data-category="graphic" href="works/graphic-yoi.html">
+              <span class="work-row-no">06</span>
+              <span class="work-row-cat"><span class="swatch-dot graphic"></span>グラフィック</span>
+              <span class="work-row-title">喫茶「宵」VI設計 / Cafe Yoi Identity</span>
+              <span class="work-row-medium">Brand Identity, Packaging, Print</span>
+              <span class="work-row-year">2025</span>
+              <span class="work-row-arrow">→</span>
+            </a>
+            <a class="work-row" data-category="info" href="works/info-wayfinding.html">
+              <span class="work-row-no">07</span>
+              <span class="work-row-cat"><span class="swatch-dot info"></span>情報</span>
+              <span class="work-row-title">静穏な避難誘導システム / Calm Wayfinding</span>
+              <span class="work-row-medium">Environmental Signage, Mobile UX</span>
+              <span class="work-row-year">2025</span>
+              <span class="work-row-arrow">→</span>
+            </a>
+            <a class="work-row" data-category="form" href="works/form-polyhedron.html">
+              <span class="work-row-no">08</span>
+              <span class="work-row-cat"><span class="swatch-dot form"></span>造形</span>
+              <span class="work-row-title">折り畳む幾何 / Folding Polyhedron</span>
+              <span class="work-row-medium">Hinoki Cypress, Machined Brass</span>
+              <span class="work-row-year">2025</span>
+              <span class="work-row-arrow">→</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="about-teaser">
+          <div>
+            <h2>制作の背景とプロフィールについて</h2>
+            <p>4つの領域を横断する制作思想、これまでの展示・受賞歴、使用ツール、および制作のご相談窓口は自己紹介ページにまとめています。</p>
+          </div>
+          <a class="btn btn-primary" href="about.html">自己紹介ページへ →</a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 高橋 蒼 / Aoi Takahashi. All Rights Reserved.</span>
+      <div class="footer-links">
+        <a href="index.html">Works</a>
+        <a href="about.html">About</a>
+        <a href="about.html#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>

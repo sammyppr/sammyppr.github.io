@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>静穏な避難誘導システム / Calm Wayfinding — 高橋 蒼 ポートフォリオ</title>
+  <meta name="description" content="情報デザイン作品『静穏な避難誘導システム / Calm Wayfinding』の詳細ページ。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;600;700&family=Shippori+Mincho:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">メインコンテンツへ移動</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-jp">高橋 蒼</span>
+        <span class="brand-en">Aoi Takahashi</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="siteNav">MENU</button>
+      <nav id="siteNav" class="site-nav" aria-label="メインナビゲーション">
+        <a class="nav-link is-active" href="../index.html">Works <span class="nav-jp">作品一覧</span></a>
+        <a class="nav-link" href="../about.html">About <span class="nav-jp">自己紹介</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="パンくずリスト">
+        <a href="../index.html">Works</a>
+        <span>/</span>
+        <a href="../index.html?category=info">情報 (Information)</a>
+        <span>/</span>
+        <span aria-current="page">静穏な避難誘導システム</span>
+      </nav>
+
+      <header class="detail-header">
+        <span class="detail-kicker"><span class="swatch-dot info"></span>情報 / Wayfinding &amp; Civic UX</span>
+        <h1 class="detail-title">静穏な避難誘導システム</h1>
+        <p class="detail-subtitle">CALM WAYFINDING — DISASTER SIGNAGE &amp; OFFLINE MOBILE UX (2025)</p>
+        <p class="detail-lead">
+          地下駅や複合施設における災害発生時のパニックを抑制し、誰でも迷わず安全区域（高台・広域避難場所）へ到達できる情報伝達システム。高コントラストの物理サインと、通信途絶下でもBLEビーコンで動作するモバイル案内UIを統合設計しました。
+        </p>
+      </header>
+
+      <figure class="detail-hero-media" style="margin:0;">
+        <img src="../assets/images/info-wayfinding.svg" alt="情報デザイン作品『静穏な避難誘導システム』サインとモバイルUI">
+        <figcaption class="detail-caption">
+          <span>FIG. 07 — ANODIZED SIGNAGE PANEL &amp; OFFLINE MESH COMPANION UI</span>
+          <span>JIS Z 8210 / WCAG AAA CONTRAST / BLE OFFLINE SYNC</span>
+        </figcaption>
+      </figure>
+
+      <div class="detail-layout">
+        <aside class="detail-specs" aria-label="作品仕様">
+          <h2 class="spec-heading">Project Specifications</h2>
+          <dl class="spec-list">
+            <div class="spec-item">
+              <dt>Category</dt>
+              <dd>情報 / Information</dd>
+            </div>
+            <div class="spec-item">
+              <dt>Year</dt>
+              <dd>2025</dd>
+            </div>
+            <div class="spec-item">
+              <dt>Role</dt>
+              <dd>リサーチ・サイン計画・ピクトグラム・UI設計</dd>
+            </div>
+            <div class="spec-item">
+              <dt>Standards</dt>
+              <dd>JIS Z 8210 / ISO 7010 準拠、色覚多様性対応</dd>
+            </div>
+            <div class="spec-item">
+              <dt>Scope</dt>
+              <dd>環境サイン、ピクトグラム体系、オフライン誘導アプリ</dd>
+            </div>
+          </dl>
+        </aside>
+
+        <div class="detail-body">
+          <section class="detail-section">
+            <h2><span class="sec-no">01</span>課題背景：なぜ「静穏」なのか</h2>
+            <p>
+              従来の非常用サインは原色の赤や点滅表示を多用するため、緊急時に利用者の焦燥感を過度に高め、判断ミスや群衆の滞留を引き起こす要因になっていました。本プロジェクトでは「情報の優先順位を極限まで整理し、落ち着いた色彩と明確な行動指示を提示すること」で安全な意思決定を支援します。
+            </p>
+          </section>
+
+          <section class="detail-section">
+            <h2><span class="sec-no">02</span>設計の3原則</h2>
+            <p>
+              1）現在地の海抜・安全高度を常に明示すること、2）矢印と距離・所要時間の3要素を視線移動ゼロで読めるブロックにまとめること、3）停電・圏外時にもサイン内蔵の蓄光材および低消費電力BLEビーコンから手元のスマートフォンへルートを引き継げること。この3点を軸に体系化しました。
+            </p>
+          </section>
+
+          <section class="detail-section">
+            <h2><span class="sec-no">03</span>システム構造と情報階層</h2>
+            <div class="artifact-box">
+              <div class="artifact-header">
+                <span class="artifact-label">System Hierarchy &amp; Accessibility</span>
+                <div class="tab-buttons" role="tablist">
+                  <button class="tab-btn is-active" type="button" data-tab="hierarchy">情報階層</button>
+                  <button class="tab-btn" type="button" data-tab="resilience">通信途絶時の挙動</button>
+                </div>
+              </div>
+
+              <div class="artifact-panel is-active" data-panel="hierarchy">
+                <div class="diagram-grid">
+                  <div class="diagram-node">
+                    <span class="diagram-node-tag">Level 1 (20m視認)</span>
+                    <h4>ピクト＋方向＋距離</h4>
+                    <p>遠方からでも「どちらへ何メートル進めば安全か」を瞬時に判別可能。</p>
+                  </div>
+                  <div class="diagram-node">
+                    <span class="diagram-node-tag">Level 2 (5m視認)</span>
+                    <h4>海抜表示・経路種別</h4>
+                    <p>現在地の海抜と目標地の安全高度（+12.4m）を示し、心理的安心感を担保。</p>
+                  </div>
+                  <div class="diagram-node">
+                    <span class="diagram-node-tag">Level 3 (近接・音声)</span>
+                    <h4>多言語・点字案内</h4>
+                    <p>日英中の具体的指示文と音声ガイド、車椅子・階段迂回ルートを併記。</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="artifact-panel" data-panel="resilience">
+                <div class="diagram-grid">
+                  <div class="diagram-node">
+                    <span class="diagram-node-tag">Hardware</span>
+                    <h4>蓄光＋E-Ink補助板</h4>
+                    <p>停電直後は蓄光ピクトが発光し、E-Inkパネルが閉鎖ルートの×印を保持。</p>
+                  </div>
+                  <div class="diagram-node">
+                    <span class="diagram-node-tag">Offline Sync</span>
+                    <h4>BLEビーコン連携</h4>
+                    <p>基地局ダウン時もサイン内ビーコンから軽量ベクタ地図を自動キャッシュ。</p>
+                  </div>
+                  <div class="diagram-node">
+                    <span class="diagram-node-tag">Cognitive Load</span>
+                    <h4>1画面1ステップ</h4>
+                    <p>モバイルUIでは複雑な地図操作を廃し、「次の角までの行動」だけを大きく提示。</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="detail-section">
+            <h2><span class="sec-no">04</span>プロトタイプ検証</h2>
+            <ul class="process-points">
+              <li>暗所模擬実験（照度10ルクス環境）にて、一般被験者・訪日外国人・高齢者の計24名で視認距離テストを実施。</li>
+              <li>従来サインと比較して、分岐点での立ち止まり時間（迷い時間）が平均3.8秒から1.4秒へ減少しました。</li>
+            </ul>
+          </section>
+        </div>
+      </div>
+
+      <nav class="detail-pagination" aria-label="前後の作品">
+        <a class="page-nav-link" href="graphic-yoi.html">
+          <span class="page-nav-dir">← PREV WORK</span>
+          <span class="page-nav-name">06 / 喫茶「宵」VI設計</span>
+        </a>
+        <a class="btn btn-outline" href="../index.html">一覧へ戻る</a>
+        <a class="page-nav-link next" href="form-polyhedron.html">
+          <span class="page-nav-dir">NEXT WORK →</span>
+          <span class="page-nav-name">08 / 折り畳む幾何</span>
+        </a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 高橋 蒼 / Aoi Takahashi. All Rights Reserved.</span>
+      <div class="footer-links">
+        <a href="../index.html">Works</a>
+        <a href="../about.html">About</a>
+        <a href="../about.html#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../scripts/main.js"></script>
+</body>
+</html>

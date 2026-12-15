@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <linearGradient id="paperBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2EFE8"/>
+      <stop offset="100%" stop-color="#E4DFD4"/>
+    </linearGradient>
+    <linearGradient id="sunShaft" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#paperBg)"/>
+
+  <!-- Soft Window Sunlight Projection -->
+  <polygon points="0,0 520,0 800,640 800,1000 180,1000 0,580" fill="url(#sunShaft)"/>
+
+  <!-- Fine Architectural Drafting Grid -->
+  <g stroke="#C7C2B5" stroke-width="1" opacity="0.75">
+    <line x1="80" y1="0" x2="80" y2="1000"/>
+    <line x1="720" y1="0" x2="720" y2="1000"/>
+    <line x1="400" y1="0" x2="400" y2="1000" stroke-dasharray="4 6"/>
+    <line x1="0" y1="100" x2="800" y2="100"/>
+    <line x1="0" y1="500" x2="800" y2="500" stroke-dasharray="4 6"/>
+    <line x1="0" y1="900" x2="800" y2="900"/>
+  </g>
+
+  <!-- Central Geometric Studio Emblem (Intersection of 4 Disciplines) -->
+  <g transform="translate(400, 470)">
+    <!-- Outer Form Circle -->
+    <circle cx="0" cy="0" r="210" fill="none" stroke="#161614" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="145" fill="none" stroke="#8C8A82" stroke-width="1" stroke-dasharray="3 5"/>
+
+    <!-- Film: Horizontal 16:9 Aperture Frame -->
+    <rect x="-130" y="-73" width="260" height="146" fill="none" stroke="#2B4C65" stroke-width="2"/>
+    <!-- Graphic: Golden-section Diagonal Axis -->
+    <line x1="-180" y1="180" x2="180" y2="-180" stroke="#C4452B" stroke-width="2"/>
+    <!-- Info: Concentric Data Nodes -->
+    <circle cx="0" cy="-145" r="8" fill="#286655"/>
+    <circle cx="145" cy="0" r="8" fill="#2B4C65"/>
+    <circle cx="0" cy="145" r="8" fill="#7C5B38"/>
+    <circle cx="-145" cy="0" r="8" fill="#C4452B"/>
+    <!-- Form: Isometric Faceted Core -->
+    <polygon points="0,-68 58,-34 58,34 0,68 -58,34 -58,-34" fill="#EFECE5" fill-opacity="0.85" stroke="#161614" stroke-width="2"/>
+    <line x1="0" y1="-68" x2="0" y2="0" stroke="#161614" stroke-width="1.5"/>
+    <line x1="58" y1="-34" x2="0" y2="0" stroke="#161614" stroke-width="1.5"/>
+    <line x1="-58" y1="-34" x2="0" y2="0" stroke="#161614" stroke-width="1.5"/>
+    <line x1="0" y1="0" x2="0" y2="68" stroke="#161614" stroke-width="1.5"/>
+  </g>
+
+  <!-- Corner Labels for the 4 Disciplines -->
+  <g font-family="'IBM Plex Mono', monospace" font-size="13" fill="#5B5A54" letter-spacing="1.5">
+    <text x="104" y="136">01 / FILM &amp; MOTION</text>
+    <text x="104" y="158" font-family="'Noto Sans JP', sans-serif" font-size="16" fill="#161614" font-weight="600">映像</text>
+
+    <text x="696" y="136" text-anchor="end">02 / GRAPHIC &amp; PRINT</text>
+    <text x="696" y="158" text-anchor="end" font-family="'Noto Sans JP', sans-serif" font-size="16" fill="#161614" font-weight="600">グラフィック</text>
+
+    <text x="104" y="852">03 / INFORMATION &amp; UX</text>
+    <text x="104" y="874" font-family="'Noto Sans JP', sans-serif" font-size="16" fill="#161614" font-weight="600">情報</text>
+
+    <text x="696" y="852" text-anchor="end">04 / OBJECT &amp; FORM</text>
+    <text x="696" y="874" text-anchor="end" font-family="'Noto Sans JP', sans-serif" font-size="16" fill="#161614" font-weight="600">造形</text>
+  </g>
+
+  <!-- Top & Bottom Plate Marks -->
+  <text x="80" y="64" font-family="'IBM Plex Mono', monospace" font-size="13" fill="#8C8A82" letter-spacing="2">ATELIER PLATE 00 — TOKYO</text>
+  <text x="720" y="64" text-anchor="end" font-family="'IBM Plex Mono', monospace" font-size="13" fill="#8C8A82">35.6762° N / 139.6503° E</text>
+
+  <text x="80" y="952" font-family="'Shippori Mincho', serif" font-size="22" fill="#161614">高橋 蒼 / AOI TAKAHASHI</text>
+  <text x="720" y="952" text-anchor="end" font-family="'IBM Plex Mono', monospace" font-size="13" fill="#8C8A82">MULTIDISCIPLINARY PRACTICE</text>
+</svg>

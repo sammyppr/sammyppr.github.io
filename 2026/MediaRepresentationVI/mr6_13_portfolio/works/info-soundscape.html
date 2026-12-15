@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>東京の音地図 / Tokyo Soundscape Archive — 高橋 蒼 ポートフォリオ</title>
+  <meta name="description" content="情報デザイン作品『東京の音地図 / Tokyo Soundscape Archive』の詳細ページ。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;600;700&family=Shippori+Mincho:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">メインコンテンツへ移動</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-jp">高橋 蒼</span>
+        <span class="brand-en">Aoi Takahashi</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="siteNav">MENU</button>
+      <nav id="siteNav" class="site-nav" aria-label="メインナビゲーション">
+        <a class="nav-link is-active" href="../index.html">Works <span class="nav-jp">作品一覧</span></a>
+        <a class="nav-link" href="../about.html">About <span class="nav-jp">自己紹介</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="パンくずリスト">
+        <a href="../index.html">Works</a>
+        <span>/</span>
+        <a href="../index.html?category=info">情報 (Information)</a>
+        <span>/</span>
+        <span aria-current="page">東京の音地図</span>
+      </nav>
+
+      <header class="detail-header">
+        <span class="detail-kicker"><span class="swatch-dot info"></span>情報 / Information &amp; Data Visualization</span>
+        <h1 class="detail-title">東京の音地図</h1>
+        <p class="detail-subtitle">TOKYO SOUNDSCAPE ARCHIVE — INTERACTIVE DATA PLATFORM (2026)</p>
+        <p class="detail-lead">
+          東京都内64地点で採取した環境音データを、地理座標・時間帯・周波数スペクトラムの3軸で可視化・試聴できるWebアーカイブ。見えない「都市の聴覚的風景」を直感的に探索可能な情報構造へと設計しました。
+        </p>
+      </header>
+
+      <figure class="detail-hero-media" style="margin:0;">
+        <img src="../assets/images/info-soundscape.jpg" alt="情報デザイン作品『東京の音地図』インタラクティブ可視化UI">
+        <figcaption class="detail-caption">
+          <span>FIG. 03 — DESKTOP INTERFACE / REAL-TIME FFT TOPOGRAPHY</span>
+          <span>64 NODES / 24H TIMELINE / WEB AUDIO API</span>
+        </figcaption>
+      </figure>
+
+      <div class="detail-layout">
+        <aside class="detail-specs" aria-label="作品仕様">
+          <h2 class="spec-heading">Project Specifications</h2>
+          <dl class="spec-list">
+            <div class="spec-item">
+              <dt>Category</dt>
+              <dd>情報 / Information</dd>
+            </div>
+            <div class="spec-item">
+              <dt>Year</dt>
+              <dd>2026</dd>
+            </div>
+            <div class="spec-item">
+              <dt>Role</dt>
+              <dd>情報設計・UI/UXデザイン・フロントエンド実装</dd>
+            </div>
+            <div class="spec-item">
+              <dt>Data Scope</dt>
+              <dd>都内64地点 × 24時間環境音サンプル（総計1,536トラック）</dd>
+            </div>
+            <div class="spec-item">
+              <dt>Tech Stack</dt>
+              <dd>WebGL, D3.js, Web Audio API, GeoJSON</dd>
+            </div>
+          </dl>
+        </aside>
+
+        <div class="detail-body">
+          <section class="detail-section">
+            <h2><span class="sec-no">01</span>概要と課題設定</h2>
+            <p>
+              都市の環境音アーカイブはこれまでリスト形式や単なる地図ピン表示にとどまり、音圧の推移や街区ごとの周波数特性の比較が困難でした。本研究プロジェクトでは「音を地理的地形（トポグラフィ）として読む」インターフェースを設計し、直感的な比較視聴を実現しています。
+            </p>
+          </section>
+
+          <section class="detail-section">
+            <h2><span class="sec-no">02</span>情報設計とインタラクション</h2>
+            <p>
+              低音域（交通・空調ノイズ）をシアン、中高音域（人の声・鳥・風鈴などの生活音）をウォームアンバーの等高線としてマッピング。タイムスライダーをドラッグすると、早朝から深夜にかけて都市の音響地形が連続的にモーフィングします。
+            </p>
+          </section>
+
+          <section class="detail-section">
+            <h2><span class="sec-no">03</span>システム構造とユーザーフロー</h2>
+            <div class="artifact-box">
+              <div class="artifact-header">
+                <span class="artifact-label">Information Architecture</span>
+                <div class="tab-buttons" role="tablist">
+                  <button class="tab-btn is-active" type="button" data-tab="pipeline">Data Pipeline</button>
+                  <button class="tab-btn" type="button" data-tab="ux">UX Exploration Flow</button>
+                </div>
+              </div>
+
+              <div class="artifact-panel is-active" data-panel="pipeline">
+                <div class="diagram-grid">
+                  <div class="diagram-node">
+                    <span class="diagram-node-tag">01 Ingest</span>
+                    <h4>Field Recording</h4>
+                    <p>48kHz/24bitで収録した音声から32バンドFFTスペクトラムとLAeq値を抽出。</p>
+                  </div>
+                  <div class="diagram-node">
+                    <span class="diagram-node-tag">02 Transform</span>
+                    <h4>Spatial Contour</h4>
+                    <p>地点間の音圧勾配を補間し、リアルタイム描画可能な軽量JSONメッシュを生成。</p>
+                  </div>
+                  <div class="diagram-node">
+                    <span class="diagram-node-tag">03 Render</span>
+                    <h4>WebGL + Audio</h4>
+                    <p>カーソルホバー位置に応じてWeb Audio APIが2地点間の環境音をシームレスにクロスフェード。</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="artifact-panel" data-panel="ux">
+                <div class="diagram-grid">
+                  <div class="diagram-node">
+                    <span class="diagram-node-tag">Step A</span>
+                    <h4>Macro Overview</h4>
+                    <p>都心全体の静穏エリアと騒音エリアの分布を一覧し、時間帯ごとの変化を俯瞰。</p>
+                  </div>
+                  <div class="diagram-node">
+                    <span class="diagram-node-tag">Step B</span>
+                    <h4>Frequency Filter</h4>
+                    <p>「鳥の声・水音」など特定帯域のフィルタをONにし、隠れた自然音を抽出。</p>
+                  </div>
+                  <div class="diagram-node">
+                    <span class="diagram-node-tag">Step C</span>
+                    <h4>Compare &amp; Listen</h4>
+                    <p>任意の2地点を選択して波形と音場を並列比較し、記録メモを参照可能。</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="detail-section">
+            <h2><span class="sec-no">04</span>成果とフィードバック</h2>
+            <ul class="process-points">
+              <li>都市計画研究者およびサウンドデザイナーを対象としたユーザーテストにて、目標地点の探索時間を従来UI比で42%短縮。</li>
+              <li>色覚多様性に配慮し、輝度コントラストと線幅の二重エンコーディングを採用しました。</li>
+            </ul>
+          </section>
+        </div>
+      </div>
+
+      <nav class="detail-pagination" aria-label="前後の作品">
+        <a class="page-nav-link" href="graphic-margin.html">
+          <span class="page-nav-dir">← PREV WORK</span>
+          <span class="page-nav-name">02 / 余白と構造</span>
+        </a>
+        <a class="btn btn-outline" href="../index.html">一覧へ戻る</a>
+        <a class="page-nav-link next" href="form-vessel.html">
+          <span class="page-nav-dir">NEXT WORK →</span>
+          <span class="page-nav-name">04 / 光の器</span>
+        </a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 高橋 蒼 / Aoi Takahashi. All Rights Reserved.</span>
+      <div class="footer-links">
+        <a href="../index.html">Works</a>
+        <a href="../about.html">About</a>
+        <a href="../about.html#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../scripts/main.js"></script>
+</body>
+</html>

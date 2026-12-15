@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <linearGradient id="wallGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E8E5DE"/>
+      <stop offset="100%" stop-color="#D6D2C9"/>
+    </linearGradient>
+    <linearGradient id="metalGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#222325"/>
+      <stop offset="100%" stop-color="#17181A"/>
+    </linearGradient>
+    <linearGradient id="amberGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E38B3D"/>
+      <stop offset="100%" stop-color="#F2B165"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#141412" flood-opacity="0.16"/>
+    </filter>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#141412" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- Architectural Concourse Background -->
+  <rect width="1600" height="900" fill="url(#wallGrad)"/>
+  <!-- Subtle architectural concrete seam lines -->
+  <g stroke="#C6C2B8" stroke-width="1" opacity="0.65">
+    <line x1="0" y1="180" x2="1600" y2="180"/>
+    <line x1="0" y1="740" x2="1600" y2="740"/>
+    <line x1="360" y1="0" x2="360" y2="900"/>
+    <line x1="1240" y1="0" x2="1240" y2="900"/>
+  </g>
+  <!-- Floor perspective strip -->
+  <rect x="0" y="740" width="1600" height="160" fill="#CFCBC1"/>
+
+  <!-- Primary Anodized Signage Panel -->
+  <g filter="url(#softShadow)">
+    <rect x="150" y="150" width="900" height="490" rx="14" fill="url(#metalGrad)"/>
+    <rect x="152" y="152" width="896" height="486" rx="12" fill="none" stroke="#3D3F43" stroke-width="1.5"/>
+  </g>
+
+  <!-- Signage Header Strip -->
+  <rect x="190" y="190" width="820" height="48" rx="4" fill="#232528"/>
+  <circle cx="218" cy="214" r="6" fill="#329F7B"/>
+  <text x="238" y="220" fill="#E6E4DD" font-family="'IBM Plex Mono', monospace" font-size="16" letter-spacing="2">CALM WAYFINDING / SECTOR B2</text>
+  <text x="980" y="220" text-anchor="end" fill="#9D9C96" font-family="'IBM Plex Mono', monospace" font-size="16">ALT +12.4m SAFE ZONE</text>
+
+  <!-- High-Contrast Directional Pictogram Area -->
+  <g transform="translate(190, 275)">
+    <!-- Emergency Safe Zone Badge -->
+    <rect x="0" y="0" width="170" height="170" rx="8" fill="#286655"/>
+    <!-- Universal Person Running / Safe Stairs Icon -->
+    <circle cx="96" cy="46" r="13" fill="#F7F5F1"/>
+    <path d="M88 64 L114 74 L128 95 M88 64 L66 80 L55 104 M88 64 L78 106 L104 128 L108 148 M78 106 L58 136" stroke="#F7F5F1" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <rect x="18" y="138" width="134" height="4" fill="#F7F5F1" opacity="0.45"/>
+
+    <!-- Japanese & English Wayfinding Copy -->
+    <text x="208" y="48" fill="#F7F5F1" font-family="'Noto Sans JP', 'Hiragino Sans', sans-serif" font-size="44" font-weight="700" letter-spacing="2">広域避難場所・高台出口</text>
+    <text x="210" y="88" fill="#B6B4AC" font-family="'Inter', sans-serif" font-size="22" letter-spacing="1">Elevated Safe Plaza — North Exit B</text>
+    <text x="210" y="122" fill="#8C8B84" font-family="'Noto Sans JP', sans-serif" font-size="18">安全区域へ徒歩 2分（約140m）/ バリアフリー経路対応</text>
+
+    <!-- Distance / Step Indicator Bar -->
+    <rect x="210" y="148" width="380" height="8" rx="4" fill="#2C2E31"/>
+    <rect x="210" y="148" width="265" height="8" rx="4" fill="url(#amberGlow)"/>
+    <text x="610" y="157" fill="#F2B165" font-family="'IBM Plex Mono', monospace" font-size="16" font-weight="600">140m →</text>
+
+    <!-- Directional Arrow Module -->
+    <g transform="translate(700, 12)">
+      <rect x="0" y="0" width="120" height="146" rx="8" fill="#25272A" stroke="#3B3D42"/>
+      <path d="M36 52 L84 52 L84 100 M84 52 L34 102" stroke="#F2B165" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <text x="60" y="130" text-anchor="middle" fill="#B6B4AC" font-family="'IBM Plex Mono', monospace" font-size="13">UP +2F</text>
+    </g>
+  </g>
+
+  <!-- Signage Bottom Multilingual Micro-Guide -->
+  <line x1="190" y1="485" x2="1010" y2="485" stroke="#2D2F33" stroke-width="1"/>
+  <g transform="translate(190, 515)" font-family="'Noto Sans JP', sans-serif" font-size="16" fill="#A5A49E">
+    <text x="0" y="0">JA  エレベーター停止時は階段Cをご利用ください</text>
+    <text x="0" y="34">EN  Use Staircase C if elevators are suspended</text>
+    <text x="0" y="68">ZH  如电梯停运，请使用C号楼梯前往高处避难区</text>
+    <text x="530" y="0" fill="#787772" font-family="'IBM Plex Mono', monospace" font-size="14">ISO 7010 / JIS Z 8210 COMPLIANT</text>
+    <text x="530" y="34" fill="#787772" font-family="'IBM Plex Mono', monospace" font-size="14">CONTRAST RATIO 14.8:1 (AAA)</text>
+    <text x="530" y="68" fill="#787772" font-family="'IBM Plex Mono', monospace" font-size="14">OFFLINE BLE BEACON ACTIVE</text>
+  </g>
+
+  <!-- Companion Mobile UI Device -->
+  <g filter="url(#cardShadow)" transform="translate(1135, 195)">
+    <rect x="0" y="0" width="315" height="585" rx="34" fill="#141517" stroke="#424449" stroke-width="2"/>
+    <rect x="14" y="14" width="287" height="557" rx="24" fill="#F7F5F1"/>
+    <!-- Dynamic island -->
+    <rect x="112" y="24" width="90" height="20" rx="10" fill="#141517"/>
+
+    <!-- Mobile App Top Status -->
+    <text x="32" y="76" fill="#286655" font-family="'IBM Plex Mono', monospace" font-size="11" font-weight="600">● OFFLINE MESH SYNCED</text>
+    <text x="32" y="106" fill="#161614" font-family="'Noto Sans JP', sans-serif" font-size="22" font-weight="700">北口高台ルート</text>
+    <text x="32" y="128" fill="#63625C" font-family="'IBM Plex Mono', monospace" font-size="12">140m · 2 min · +12.4m elevation</text>
+
+    <!-- Simplified Topological Map Card -->
+    <rect x="28" y="148" width="259" height="220" rx="12" fill="#EFECE5" stroke="#DEDBD2"/>
+    <g stroke="#CFCBC0" stroke-width="1">
+      <line x1="28" y1="205" x2="287" y2="205"/>
+      <line x1="28" y1="265" x2="287" y2="265"/>
+      <line x1="115" y1="148" x2="115" y2="368"/>
+      <line x1="200" y1="148" x2="200" y2="368"/>
+    </g>
+    <!-- Route Path -->
+    <path d="M68 330 L68 242 L212 242 L212 185" stroke="#286655" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <circle cx="68" cy="330" r="8" fill="#161614"/>
+    <circle cx="68" cy="330" r="15" fill="#161614" opacity="0.15"/>
+    <circle cx="212" cy="185" r="10" fill="#E38B3D"/>
+    <text x="176" y="172" fill="#161614" font-family="'IBM Plex Mono', monospace" font-size="11" font-weight="600">SAFE ZONE</text>
+
+    <!-- Step Cards -->
+    <rect x="28" y="384" width="259" height="72" rx="10" fill="#FFFFFF" stroke="#DEDBD2"/>
+    <text x="44" y="410" fill="#161614" font-family="'Noto Sans JP', sans-serif" font-size="14" font-weight="600">01  通路Bを直進（60m）</text>
+    <text x="44" y="434" fill="#63625C" font-family="'Noto Sans JP', sans-serif" font-size="12">手すり・誘導点字ブロック沿い</text>
+
+    <rect x="28" y="468" width="259" height="72" rx="10" fill="#161614"/>
+    <text x="44" y="494" fill="#F7F5F1" font-family="'Noto Sans JP', sans-serif" font-size="14" font-weight="600">02  階段Cで2階北口へ</text>
+    <text x="44" y="518" fill="#B6B4AC" font-family="'Noto Sans JP', sans-serif" font-size="12">広域避難広場（海抜 +12.4m）</text>
+  </g>
+</svg>
