@@ -45,7 +45,7 @@ ChatGPT/GeminiといったAIチャットについて学修する。
 12.   [AIツールII](./mr6_12.md)
 RAG技術を簡単に利用できるNotebookLMについて学修する。
 
-13.   [AIツールIII]
+13.   [AIツールIII](./mr6_13.md)
 AI統合開発環境（IDE）であるAntigravityについて学修する。
 
 14.   [AIツールIV]
