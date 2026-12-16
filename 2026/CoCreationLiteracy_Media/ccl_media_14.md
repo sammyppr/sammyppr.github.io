@@ -17,5 +17,4 @@
 [スライド資料](./ccl_media_14slide.pdf){:target="_blank"}
 
 
-TODO: シラバスに流れがないので、それを整理して振り返りましょう。
 
