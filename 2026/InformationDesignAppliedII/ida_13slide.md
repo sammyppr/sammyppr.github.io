@@ -12,7 +12,6 @@ footer: ""
 
 # 目次<!-- omit in toc -->
 
-- [初めに 今週のAIトピック](#初めに-今週のaiトピック)
 - [ポートフォリオサイト](#ポートフォリオサイト)
     - [ページ構成](#ページ構成)
     - [ヘッダーフッター](#ヘッダーフッター)
@@ -24,18 +23,6 @@ footer: ""
     - [CSSの書き方注意](#cssの書き方注意)
 
 
-
-# 初めに 今週のAIトピック
-- [ChatGPTからAdobe製品(Photoshop,Express,Acrobat)の機能が使える](https://news.adobe.com/ja/news/2025/12/20251211-adobe-photosop-express-acrobat-chatgpt)
-- [ChatGPT5.2発表](https://news.yahoo.co.jp/articles/0844310d401227dbdea950dd67e326086834a7dd)
-- [CursorにDesignEditorが実装](https://www.youtube.com/watch?v=8MFuRHeDTTg)
-
-詳しくは、メディア表現VIにて扱おうと思います。
-Leaderboardだけ見ておきましょう。
-
-- [LMarena Leaderboard](https://lmarena.ai/ja/leaderboard)
-
-> LMArena Leaderboardは、様々なAIモデル（大規模言語モデルなど）のパフォーマンスを、ユーザーからの投票に基づいてリアルタイムでランキング化して表示するプラットフォームです
 
 
 # ポートフォリオサイト
@@ -122,6 +109,9 @@ All, 及びジャンルごとにページを作成し、そこに掲載する作
 ### CSSの書き方注意
 CSSで変数を使えるようになっているのだから、後での修正を睨んで、変数を積極的に使っていこう
 
+<!--
 - [【超便利】CSS変数って知ってる？使いこなしてコーディングを効率化しよう！](https://pengi-n.co.jp/blog/css-custom-properties/)
+  -->
+  
 - [CSSで変数(カスタムプロパティ)を使ってみよう](https://www.webcreatorbox.com/tech/css-variables)
 
