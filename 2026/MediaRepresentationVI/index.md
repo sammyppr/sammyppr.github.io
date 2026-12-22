@@ -48,7 +48,7 @@ RAG技術を簡単に利用できるNotebookLMについて学修する。
 13.   [AIツールIII](./mr6_13.md)
 AI統合開発環境（IDE）であるAntigravityについて学修する。
 
-14.   [AIツールIV]
+14.   [AIツールIV](./mr6_14.md)
 AIの最新動向について学修する
 
 15.  [まとめ]
